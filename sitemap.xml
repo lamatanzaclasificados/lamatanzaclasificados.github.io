@@ -39,8 +39,6 @@
   </url>
   
 
-
-
   <url>
     <loc>https://www.lamatanzaclasificados.com.ar/comercio/servicio-tecnico-de-refrigeracion-roman.html</loc>
     <lastmod>2026-06-20</lastmod>
@@ -75,16 +73,7 @@
       <image:title>Servicio Técnico AZ</image:title>
     </image:image>
   </url>
-  <url>
-    <loc>https://www.lamatanzaclasificados.com.ar/comercio/papeleria-creativa.html</loc>
-    <lastmod>2026-06-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.lamatanzaclasificados.com.ar/img/papeleria-creativa.webp</image:loc>
-      <image:title>Papelería Creativa</image:title>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://www.lamatanzaclasificados.com.ar/comercio/alquileres-combo-fiestas-rafael-castillo.html</loc>
     <lastmod>2026-06-26</lastmod>
@@ -97,16 +86,6 @@
   </url>
   
   <url>
-    <loc>https://www.lamatanzaclasificados.com.ar/comercio/masajes-terapeuticos-en-laferrere.html</loc>
-    <lastmod>2026-06-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.lamatanzaclasificados.com.ar/img/masokinergista.webp</image:loc>
-      <image:title>Bellos Mimos Spa</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.lamatanzaclasificados.com.ar/comercio/podologia-integral-en-laferrere.html</loc>
     <lastmod>2026-06-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -116,36 +95,7 @@
       <image:title>Podología Integral</image:title>
     </image:image>
   </url>
-  <url>
-    <loc>https://www.lamatanzaclasificados.com.ar/comercio/electricidad-del-automovil.html</loc>
-    <lastmod>2026-06-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.lamatanzaclasificados.com.ar/img/electricidad-del-automovil.webp</image:loc>
-      <image:title>SOLUCIONES ELÉCTRICAS PARA TU VEHÍCULO</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.lamatanzaclasificados.com.ar/comercio/h-p-moda-estilo.html</loc>
-    <lastmod>2026-06-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.lamatanzaclasificados.com.ar/img/h-p-moda-estilo.webp</image:loc>
-      <image:title>H&amp;P Moda &amp; Estilo</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.lamatanzaclasificados.com.ar/comercio/manicura-y-podoestetica-en-rafael-castillo.html</loc>
-    <lastmod>2026-06-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.lamatanzaclasificados.com.ar/img/myrian-manos-y-pies.webp</image:loc>
-      <image:title>Myrian Manos &amp; Pies</image:title>
-    </image:image>
-  </url>
+  
   <url>
     <loc>https://www.lamatanzaclasificados.com.ar/comercio/arpy-turismo.html</loc>
     <lastmod>2026-07-02</lastmod>
@@ -164,16 +114,6 @@
     <image:image>
       <image:loc>https://www.lamatanzaclasificados.com.ar/img/kiosco-los-3-hermanos.webp</image:loc>
       <image:title>Kiosco y Creaciones 3 Hermanos</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.lamatanzaclasificados.com.ar/comercio/estetica-vehicular-myg.html</loc>
-    <lastmod>2026-07-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.lamatanzaclasificados.com.ar/img/estetica-vehicular-myg.webp</image:loc>
-      <image:title>Estética Vehicular M&amp;G</image:title>
     </image:image>
   </url>
   
@@ -217,16 +157,7 @@
     <image:title>Estética Briela - peluquería y centro de estética en Isidro Casanova</image:title>
   </image:image>
 </url>
-<url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/peluqueria-canina-chicho-gonzalez-catan.html</loc>
-  <lastmod>2026-07-13</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/peluqueria-canina-chicho.webp</image:loc>
-    <image:title>Peluquería Canina - Chicho - González Catán</image:title>
-  </image:image>
-</url>
+
 
 <url>
   <loc>https://www.lamatanzaclasificados.com.ar/comercio/axe-costuras.html</loc>
@@ -641,6 +572,16 @@
     <image:image>
       <image:loc>https://www.lamatanzaclasificados.com.ar/img/herreria-herrero-oscar-laferrere.webp</image:loc>
       <image:title>Herrería Oscar en Laferrere</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.lamatanzaclasificados.com.ar/comercio/nu-skin-scion.html</loc>
+    <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.lamatanzaclasificados.com.ar/img/nu-skin-scion-la-matanza.webp</image:loc>
+      <image:title>Nu Skin Scion</image:title>
     </image:image>
   </url>
 
