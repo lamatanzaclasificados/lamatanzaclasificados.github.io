@@ -261,36 +261,8 @@
     <image:title>Barber Shop - Ciudad Evita</image:title>
   </image:image>
 </url> 
-<url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/inflables-y-decoraciones-laferrere.html</loc>
-  <lastmod>2026-08-12</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/inflables-decoraciones-laferrere.webp</image:loc>
-    <image:title>Inflables y Decoraciones ZD - Laferrere</image:title>
-  </image:image>
-</url>
-<url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/comidas-caseras-laferrere.html</loc>
-  <lastmod>2026-08-12</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/comidas-elvira-laferrere.webp</image:loc>
-    <image:title>Comidas Caseras - Laferrere</image:title>
-  </image:image>
-</url>
-<url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/mini-fletes-laferrere.html</loc>
-  <lastmod>2026-08-12</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/mini-fletes-laferrere.webp</image:loc>
-    <image:title>Mini Fletes - Laferrere</image:title>
-  </image:image>
-</url>
+
+
 <url>
   <loc>https://www.lamatanzaclasificados.com.ar/comercio/alisados-laferrere.html</loc>
   <lastmod>2026-08-12</lastmod>
@@ -582,6 +554,16 @@
     <image:image>
       <image:loc>https://www.lamatanzaclasificados.com.ar/img/nu-skin-scion-la-matanza.webp</image:loc>
       <image:title>Nu Skin Scion</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.lamatanzaclasificados.com.ar/comercio/spa-mi-momento-laferrere.html</loc>
+    <lastmod>2026-12-1</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.lamatanzaclasificados.com.ar/img/spa-mi-momento-laferrere.webp</image:loc>
+      <image:title>Spa Mi Momento</image:title>
     </image:image>
   </url>
 
