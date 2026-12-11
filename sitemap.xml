@@ -566,6 +566,16 @@
       <image:title>Spa Mi Momento</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.lamatanzaclasificados.com.ar/comercio/lidia-viajes-tours.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.lamatanzaclasificados.com.ar/img/lidia-viajes-tours.webp</image:loc>
+      <image:title>Lidia Viajes y Tours</image:title>
+    </image:image>
+  </url>
 
 
 </urlset>
