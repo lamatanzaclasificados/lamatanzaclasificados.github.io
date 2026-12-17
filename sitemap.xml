@@ -37,8 +37,6 @@
       <image:title>Pastelería y Repostería C&amp;C</image:title>
     </image:image>
   </url>
-  
-
   <url>
     <loc>https://www.lamatanzaclasificados.com.ar/comercio/servicio-tecnico-de-refrigeracion-roman.html</loc>
     <lastmod>2026-06-20</lastmod>
@@ -274,26 +272,6 @@
   </image:image>
 </url>
 <url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/la-galeria-casa-de-te-gonzalez-catan.html</loc>
-  <lastmod>2026-08-15</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/casa-de-te.webp</image:loc>
-    <image:title>La Galería - González Catan</image:title>
-  </image:image>
-</url>
-<url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/ecografias-gonzalez-catan-km32.html</loc>
-  <lastmod>2026-08-18</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/ecografias.webp</image:loc>
-    <image:title>Ecografías - González Catan (Km32)</image:title>
-  </image:image>
-</url>
-<url>
   <loc>https://www.lamatanzaclasificados.com.ar/comercio/venta-de-lotes-canuelas.html</loc>
   <lastmod>2026-08-18</lastmod>
   <changefreq>monthly</changefreq>
@@ -353,16 +331,6 @@
     <image:title>Yoga con July - Clases de Yoga en Laferrere</image:title>
   </image:image>
 </url>
-<url>
-  <loc>https://www.lamatanzaclasificados.com.ar/comercio/bobinado-de-motores-la-tablada.html</loc>
-  <lastmod>2026-08-31</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-  <image:image>
-    <image:loc>https://www.lamatanzaclasificados.com.ar/img/reparacion-motores.webp</image:loc>
-    <image:title>Bobinado y Reparación de Motores - La Tablada</image:title>
-  </image:image>
-</url> 
 
   <url>
   <loc>https://www.lamatanzaclasificados.com.ar/comercio/terapias-interdisciplinarias-ramos-mejia.html</loc>
@@ -547,6 +515,16 @@
     </image:image>
   </url>
   <url>
+  <loc>https://www.lamatanzaclasificados.com.ar/comercio/la-galeria-casa-de-te-gonzalez-catan.html</loc>
+  <lastmod>2026-11-20</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+  <image:image>
+    <image:loc>https://www.lamatanzaclasificados.com.ar/img/casa-de-te.webp</image:loc>
+    <image:title>La Galería - González Catan</image:title>
+  </image:image>
+  </url>
+  <url>
     <loc>https://www.lamatanzaclasificados.com.ar/comercio/nu-skin-scion.html</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -574,6 +552,16 @@
     <image:image>
       <image:loc>https://www.lamatanzaclasificados.com.ar/img/lidia-viajes-tours.webp</image:loc>
       <image:title>Lidia Viajes y Tours</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.lamatanzaclasificados.com.ar/comercio/electricista-matriculado-buenos-aires.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.lamatanzaclasificados.com.ar/img/electricista-matriculado-buenos-aires.webp</image:loc>
+      <image:title>Soluciones Eléctricas - Electricista Matriculado</image:title>
     </image:image>
   </url>
 
